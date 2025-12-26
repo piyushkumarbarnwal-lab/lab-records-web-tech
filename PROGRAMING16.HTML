@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Show Hide & Toggle Class</title>
+  <style>
+    #box {
+      width: 200px;
+      height: 100px;
+      background: rgb(230, 173, 187);
+      margin-bottom: 10px;
+      display: none;
+    }
+    .highlight {
+      background: yellow;
+    }
+  </style>
+</head>
+<body>
+  <div id="box">This is a box\N PIYUSH BARNWAL</div>
+  <button id="btn">Show / Hide</button>
+  <script>
+    const box = document.getElementById("box");
+    const btn = document.getElementById("btn");
+    btn.onclick = function () {
+      box.style.display = box.style.display === "none" ? "block" : "none";
+      box.classList.toggle("highlight");
+    };
+  </script>
+</body>
+</html>
